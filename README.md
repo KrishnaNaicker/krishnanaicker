@@ -1,6 +1,6 @@
 ![](https://komarev.com/ghpvc/?username=KrishnaNaicker&color=22C768&style=flat-square&label=profile+views)
 
-<img src="./assets/name.svg" width="100%" alt="krishna naicker: ai engineer, building an ai app builder" />
+<img src="./assets/name.svg" width="100%" alt="krishna naicker" /><br><img src="./assets/tag-left.svg" width="27.49%" alt="ai engineer, building " /><a href="https://kriti.allcognix.com"><img src="./assets/tag-kriti.svg" width="5.75%" alt="kriti" /></a><img src="./assets/tag-right.svg" width="8.82%" alt=", pune" />
 
 ## Mostly agents, lately.
 
