@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="45" height="28" viewBox="0 0 45 28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
+<clipPath id="t"><rect x="0" y="0" height="28" width="0"><animate attributeName="width" values="0;9;18;27;36;45" keyTimes="0.0000;0.2000;0.4000;0.6000;0.8000;1.0000" calcMode="discrete" dur="0.255s" begin="2.774s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#t)"><text x="0" y="17" fill="#5EEAA0" font-size="15" textLength="45" xml:space="preserve">kriti</text><rect x="0" y="21" width="45" height="1.2" fill="#5EEAA0"/></g>
+</svg>
