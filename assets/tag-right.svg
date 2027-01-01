@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="69" height="28" viewBox="0 0 69 28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace">
-<clipPath id="t"><rect x="0" y="0" height="28" width="0"><animate attributeName="width" values="0;9;18;27;36;45;54;63" keyTimes="0.0000;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571;1.0000" calcMode="discrete" dur="0.357s" begin="3.030s" fill="freeze"/></rect></clipPath>
-<g clip-path="url(#t)"><text x="0" y="17" fill="#4FAE7C" font-size="15" textLength="63" xml:space="preserve"> · pune</text></g>
-<rect x="64" y="4" width="1.5" height="16" fill="#22C768" opacity="0"><set attributeName="opacity" to="1" begin="3.387s"/><animate attributeName="fill-opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1s" begin="3.387s" repeatCount="indefinite"/></rect>
-</svg>
